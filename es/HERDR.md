@@ -3,6 +3,7 @@
 Preguntas y respuestas opcionales para el trabajo persistente de agentes, primero local o primero remoto.
 
 Use [REMOTE-ACCESS.md](REMOTE-ACCESS.md) para el flujo adaptable del equipo y los ejercicios de aceptación.
+Use [REX.md](REX.md) cuando Rex conserva las sesiones y Herdr administra solo los worktrees.
 
 ## P: ¿Qué problema resuelve Herdr?
 

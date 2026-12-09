@@ -1,7 +1,7 @@
 # REMOTE-ACCESS
 
 El acceso remoto es un perfil opcional. Conserve el contrato de tareas y evidencia al cambiar VPN o terminal.
-Use [HERDR.md](HERDR.md) para sesiones persistentes y [COMPOSITION.md](COMPOSITION.md) para elegir adaptadores.
+Use [HERDR.md](HERDR.md) o [REX.md](REX.md) para sesiones persistentes y [COMPOSITION.md](COMPOSITION.md) para elegir adaptadores.
 
 ## Modelo de acceso
 

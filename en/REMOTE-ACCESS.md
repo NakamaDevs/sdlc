@@ -1,7 +1,7 @@
 # REMOTE-ACCESS
 
 Remote access is an optional team profile. Keep the same task and evidence contract when the VPN or terminal changes.
-Use [HERDR.md](HERDR.md) for persistent sessions and [COMPOSITION.md](COMPOSITION.md) for adapter selection.
+Use [HERDR.md](HERDR.md) or [REX.md](REX.md) for persistent sessions and [COMPOSITION.md](COMPOSITION.md) for adapter selection.
 
 ## Access model
 

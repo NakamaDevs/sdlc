@@ -47,6 +47,7 @@ Las guías complementarias explican prácticas específicas. No sustituyen los a
 - [DEPLOY.md](DEPLOY.md) — planificación de releases, publicación, deployment, promoción y rollback.
 - [PRIVACY.md](PRIVACY.md) — PII, PHI, minimización, datos sintéticos, detección y respuesta.
 - [FACTORY.md](FACTORY.md) — roles de la fábrica de software, resumen del propietario, cadencias, contabilidad de pérdidas, delegación y adopción.
+- [REX.md](REX.md) — Rex y Moshi para supervisar agentes desde un teléfono, configuración de hosts, hooks y notificaciones.
 - [NAKAMADEVS.md](NAKAMADEVS.md) — perfil opcional de política, skills, stack y propiedad. Mantenga este perfil al final.
 
 ## Ingeniería de harness
