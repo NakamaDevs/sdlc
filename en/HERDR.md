@@ -3,6 +3,7 @@
 Optional Q&A for persistent local-first and remote-first agent work.
 
 Use [REMOTE-ACCESS.md](REMOTE-ACCESS.md) for the composable team workflow and acceptance exercises.
+Use [REX.md](REX.md) when Rex keeps the sessions and Herdr manages only worktrees.
 
 ## Q: What problem does Herdr solve?
 

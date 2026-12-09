@@ -131,6 +131,15 @@ Ejecute `mise run check:prompt-injection` antes de que un agente lea una instant
 - [Tailscale SSH](https://tailscale.com/docs/features/tailscale-ssh)
 - [Moshi connections](https://getmoshi.app/docs/connections)
 - [Moshi Herdr](https://getmoshi.app/docs/herdr)
+- [Rex documentation](https://www.superlogical.com/rex/docs)
+- [Rex agent setup](https://www.superlogical.com/rex/docs/automate/agent-skill)
+- [Rex Program Status Protocol](https://www.superlogical.com/rex/docs/build/program-status)
+- [Rex remote access](https://www.superlogical.com/rex/docs/linux/remote-access)
+- [Moshi Rex](https://getmoshi.app/docs/rex)
+- [Moshi hooks](https://getmoshi.app/docs/hooks)
+- [Moshi hook settings](https://getmoshi.app/docs/hook-settings)
+- [Moshi notifications](https://getmoshi.app/docs/notifications)
+- [Moshi end-to-end encryption](https://getmoshi.app/docs/e2ee)
 
 ## Referencias de flujos de ramas
 

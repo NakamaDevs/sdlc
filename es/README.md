@@ -51,7 +51,8 @@ Use [AGENT-TEAM.md](AGENT-TEAM.md), [WORKSPACES.md](WORKSPACES.md), [LOCAL-TOOLS
 37. [PRIVACY.md](PRIVACY.md) — PII, PHI, minimización, datos sintéticos, detección y respuesta.
 38. [JOURNEY.md](JOURNEY.md) — prueba de concepto de seis etapas, lecciones, evidencia de modelos y salidas medibles.
 39. [FACTORY.md](FACTORY.md) — roles de la fábrica de software, resumen del propietario, cadencias, contabilidad de pérdidas, delegación y adopción.
-40. [NAKAMADEVS.md](NAKAMADEVS.md) — perfil opcional de política, skills, stack y propiedad de NakamaDevs. Mantenga este perfil al final.
+40. [REX.md](REX.md) — Rex y Moshi para supervisar agentes desde un teléfono, configuración de hosts, hooks y notificaciones.
+41. [NAKAMADEVS.md](NAKAMADEVS.md) — perfil opcional de política, skills, stack y propiedad de NakamaDevs. Mantenga este perfil al final.
 
 ## Referencias
 

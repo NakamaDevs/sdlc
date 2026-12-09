@@ -47,6 +47,7 @@ The companion guides explain focused practices. They do not replace the core pro
 - [DEPLOY.md](DEPLOY.md) — release planning, publication, deployment, promotion, and rollback.
 - [PRIVACY.md](PRIVACY.md) — PII, PHI, minimization, synthetic data, detection, and response.
 - [FACTORY.md](FACTORY.md) — software factory roles, owner brief, cadences, loss accounting, delegation, and adoption.
+- [REX.md](REX.md) — Rex and Moshi for agent supervision from a phone, host setup, hooks, and notifications.
 - [NAKAMADEVS.md](NAKAMADEVS.md) — optional organization policy, skills, stack, and ownership profile. Keep this profile last.
 
 ## Harness engineering

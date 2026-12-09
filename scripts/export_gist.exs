@@ -51,6 +51,7 @@ defmodule GistExport do
     {"REMOTE-ACCESS.md", "z44-REMOTE-ACCESS.md"},
     {"JOURNEY.md", "z45-JOURNEY.md"},
     {"FACTORY.md", "z46-FACTORY.md"},
+    {"REX.md", "z47-REX.md"},
     {"NAKAMADEVS.md", "zz01-NAKAMADEVS.md"}
   ]
 
