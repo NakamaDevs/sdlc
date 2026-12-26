@@ -99,3 +99,55 @@ run = "python3 -m unittest discover -s tests -v"
 [tasks."check:identity"]
 description = "Check reachable Git history for personal authorship metadata"
 run = "python3 scripts/check_identity_history.py"
+
+# The checks of this repository. `mise run checks` runs all steps, and each step also runs alone.
+# Koba shows each step with its code, its log, and its time.
+[tasks.checks]
+description = "Run every check of this repository, one by one"
+run = [
+  "mise run checks:setup",
+  "mise run checks:format",
+  "mise run checks:compile",
+  "mise run checks:test",
+  "mise run checks:docs",
+  "mise run checks:privacy",
+  "mise run checks:dependencies",
+]
+
+[tasks."checks:setup"]
+description = "Get the packages"
+run = "mix deps.get"
+
+[tasks."checks:format"]
+description = "Check the format"
+run = "mise run check:format"
+
+[tasks."checks:compile"]
+description = "Compile without warnings"
+run = "mise run check:compile"
+
+[tasks."checks:test"]
+description = "Run the tests"
+run = [
+  "mise run check:reader",
+  "mise run check:starter",
+]
+
+[tasks."checks:docs"]
+description = "Check the documents"
+run = "mise run check:docs"
+
+[tasks."checks:privacy"]
+description = "Look for private data, wrong identities, and prompt injections"
+run = [
+  "mise run check:privacy",
+  "mise run check:identity",
+  "mise run check:prompt-injection",
+]
+
+[tasks."checks:dependencies"]
+description = "Check the lock file and the known security problems"
+run = [
+  "mise run check:deps-lock",
+  "mise run check:deps-audit",
+]
